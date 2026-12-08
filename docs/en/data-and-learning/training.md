@@ -1,7 +1,7 @@
 # Training
 
 `ghand train` is a wrapper around `lerobot-train`. It supplies ACT defaults for
-LEAP V1 KAIZEN while forwarding unknown options to LeRobot so advanced settings
+LEAP V1 Kaizen while forwarding unknown options to LeRobot so advanced settings
 remain available.
 
 ## Train on a local dataset

@@ -1,4 +1,4 @@
-"""LeRobot plugin entrypoint for the LEAP V1 KAIZEN hand."""
+"""LeRobot plugin entrypoint for the LEAP V1 Kaizen hand."""
 
 from ghand.lerobot_plugin.config_ghand import GHandRobotConfig
 from ghand.lerobot_plugin.robot import GHandRobot

@@ -6,7 +6,7 @@
 
 [![Algomatic Dynamics](./assets/1500x500.jpeg)](https://algomatic-dynamics.com/)
 
-ghand is the Python SDK for the LEAP V1 KAIZEN robot hand by
+ghand is the Python SDK for the LEAP V1 Kaizen robot hand by
 [Algomatic Dynamics](https://algomatic-dynamics.com/): a four-finger, 16-DoF
 hand in the LEAP Hand v1 lineage, built for robot-learning research. The
 package covers joint-level control, an operator Web UI, webcam teleoperation
@@ -70,7 +70,7 @@ https://github.com/user-attachments/assets/6a40e5de-6777-4a09-aa5f-7660fe6131df
 - **Web UI**: `ghand ui` puts torque, joint targets, and e-stop in the browser,
   next to a 3D model of the hand.
 - **Webcam teleoperation**: `ghand teleop` mirrors your hand, tracked by
-  MediaPipe, onto LEAP V1 KAIZEN.
+  MediaPipe, onto LEAP V1 Kaizen.
 - **Rerun visualization**: `--rerun` shows camera, targets, measured state, and
   latency on one timeline.
 - **MuJoCo**: the model is generated from the packaged URDF, with cube and
@@ -148,9 +148,9 @@ list before enabling torque.
 
 ```bash
 ghand download-hand-model                                    # MediaPipe hand landmarker, once
-ghand teleop --camera 0 --port auto --rerun                  # webcam hand → LEAP V1 KAIZEN
+ghand teleop --camera 0 --port auto --rerun                  # webcam hand → LEAP V1 Kaizen
 ghand record --repo-id <user>/ghand-demo --port auto         # LeRobot dataset
-ghand train --repo-id <user>/ghand-demo                      # lerobot-train with LEAP V1 KAIZEN defaults
+ghand train --repo-id <user>/ghand-demo                      # lerobot-train with LEAP V1 Kaizen defaults
 ghand run-policy --policy-path outputs/train/<run> --backend mujoco   # roll the trained policy out in MuJoCo
 ```
 
@@ -159,9 +159,9 @@ tools accept `--robot.type=ghand` directly.
 
 ## Coming from LEAP Hand
 
-LEAP V1 KAIZEN is built to be compatible with the LEAP Hand v1: the same
+LEAP V1 Kaizen is built to be compatible with the LEAP Hand v1: the same
 servos, motor IDs, and servo zero, so the LEAP Hand API and code written for it
-drive LEAP V1 KAIZEN unchanged. ghand's own Python API names joints and
+drive LEAP V1 Kaizen unchanged. ghand's own Python API names joints and
 measures them in radians from the open pose; the `ghand.hand.leap` helpers
 convert LEAP vectors to and from that representation. See the
 [migration notes](./docs/en/guides/coming-from-leap-hand.md).

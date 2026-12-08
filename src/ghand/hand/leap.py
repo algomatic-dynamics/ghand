@@ -1,6 +1,6 @@
 """Conversions between LEAP Hand API joint vectors and ghand joint names.
 
-LEAP V1 KAIZEN is compatible with the LEAP Hand v1, so the LEAP Hand API drives
+LEAP V1 Kaizen is compatible with the LEAP Hand v1, so the LEAP Hand API drives
 it unchanged. These helpers translate between the LEAP vector representation and
 ghand's named joints. The LEAP Hand API orders its 16 values by Dynamixel ID:
 index 0..3, middle 4..7, ring 8..11, thumb 12..15. ``LEAPsim`` values are

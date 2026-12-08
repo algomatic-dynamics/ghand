@@ -188,12 +188,12 @@ def test_lerobot_plugin_send_action_validates_action_schema(tmp_path: Path) -> N
     try:
         missing = dict(action)
         missing.pop(first_joint)
-        with pytest.raises(ValueError, match="Missing LEAP V1 KAIZEN action key"):
+        with pytest.raises(ValueError, match="Missing LEAP V1 Kaizen action key"):
             robot.send_action(missing)
 
         extra = dict(action)
         extra["extra.pos"] = 0.0
-        with pytest.raises(ValueError, match="Unsupported LEAP V1 KAIZEN action key"):
+        with pytest.raises(ValueError, match="Unsupported LEAP V1 Kaizen action key"):
             robot.send_action(extra)
 
         nonfinite = dict(action)

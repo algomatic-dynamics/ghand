@@ -1,4 +1,4 @@
-"""Export the packaged LEAP V1 KAIZEN URDF into MuJoCo assets for RL experiments."""
+"""Export the packaged LEAP V1 Kaizen URDF into MuJoCo assets for RL experiments."""
 
 from __future__ import annotations
 
@@ -247,7 +247,7 @@ _HAND_SELF_COLLISION_UNIQUE_BIT_OFFSET: Final[int] = 4
 
 
 class MujocoExportError(RuntimeError):
-    """Raised when a LEAP V1 KAIZEN MuJoCo model cannot be exported."""
+    """Raised when a LEAP V1 Kaizen MuJoCo model cannot be exported."""
 
 
 @dataclass(frozen=True)
@@ -295,7 +295,7 @@ def export_mujoco_hand_model(
     physics_profile: MujocoPhysicsProfile = DEFAULT_MUJOCO_PHYSICS_PROFILE,
     validate: bool = False,
 ) -> MujocoHandExportResult:
-    """Export the LEAP V1 KAIZEN right-hand URDF to a lightweight MuJoCo MJCF model.
+    """Export the LEAP V1 Kaizen right-hand URDF to a lightweight MuJoCo MJCF model.
 
     MuJoCo's URDF compiler is used to preserve the URDF kinematic tree. The
     exported MJCF then adds converted visual mesh geoms, versioned convex-part
@@ -316,7 +316,7 @@ def export_mujoco_hand_model(
         joint_ranges = mujoco_joint_ranges_from_urdf(source_urdf)
     except (OSError, ValueError, ET.ParseError) as exc:
         raise MujocoExportError(
-            f"Failed to load LEAP V1 KAIZEN joint limits from URDF: {source_urdf}: {exc}"
+            f"Failed to load LEAP V1 Kaizen joint limits from URDF: {source_urdf}: {exc}"
         ) from exc
     mesh_dir = output_root / "meshes"
     collision_manifest_path = (

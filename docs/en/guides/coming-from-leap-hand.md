@@ -1,8 +1,8 @@
 # Coming from LEAP Hand
 
-LEAP V1 KAIZEN is built to be compatible with the LEAP Hand v1. It uses the
+LEAP V1 Kaizen is built to be compatible with the LEAP Hand v1. It uses the
 same Dynamixel servos, the same motor IDs per finger, and the same servo zero,
-so the LEAP Hand API and code written for it drive LEAP V1 KAIZEN unchanged.
+so the LEAP Hand API and code written for it drive LEAP V1 Kaizen unchanged.
 This page is for the other direction: moving LEAP code onto ghand's own Python
 API.
 
@@ -14,7 +14,7 @@ API.
   Homing Offset(20) stays 0 on every motor. `ghand doctor` checks this.
 - One serial adapter, 1,000,000 bps by default.
 - The LEAP Hand API itself: `LeapNode`, `set_leap`, `read_pos`, and the rest
-  work on LEAP V1 KAIZEN as they do on a LEAP Hand.
+  work on LEAP V1 Kaizen as they do on a LEAP Hand.
 
 ## How ghand represents joints
 

@@ -6,7 +6,7 @@
 
 [![Algomatic Dynamics](./assets/1500x500.jpeg)](https://algomatic-dynamics.com/)
 
-ghandは、[Algomatic Dynamics](https://algomatic-dynamics.com/)のロボットハンド「LEAP V1 KAIZEN」のためのPython SDKです。LEAP V1 KAIZENはLEAP Hand v1系の4指16自由度ハンドで、ロボット学習の研究向けに設計されています。このパッケージは、関節レベルの制御、オペレータWeb UI、MediaPipeによるWebカメラテレオペレーション、MuJoCoシミュレーション、LeRobot連携を提供します。
+ghandは、[Algomatic Dynamics](https://algomatic-dynamics.com/)のロボットハンド「LEAP V1 Kaizen」のためのPython SDKです。LEAP V1 KaizenはLEAP Hand v1系の4指16自由度ハンドで、ロボット学習の研究向けに設計されています。このパッケージは、関節レベルの制御、オペレータWeb UI、MediaPipeによるWebカメラテレオペレーション、MuJoCoシミュレーション、LeRobot連携を提供します。
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ https://github.com/user-attachments/assets/6a40e5de-6777-4a09-aa5f-7660fe6131df
 
 - **Python API**：`Hand`ひとつで仮想ハンド、実機、MuJoCoを同じコードで動かせます。
 - **Web UI**：`ghand ui`でトルク、関節目標、緊急停止をブラウザから操作し、3Dモデルで確認できます。
-- **Webカメラテレオペ**：`ghand teleop`でMediaPipeが読み取った自分の手の動きをLEAP V1 KAIZENに写せます。
+- **Webカメラテレオペ**：`ghand teleop`でMediaPipeが読み取った自分の手の動きをLEAP V1 Kaizenに写せます。
 - **Rerun可視化**：`--rerun`でカメラ映像、目標値、計測値、遅延を1つの時間軸で見られます。
 - **MuJoCo**：同梱URDFからモデルを自動生成し、キューブとハンドルのシーンですぐ試せます。
 - **LeRobot連携**：`ghand record`、`ghand train`、`ghand run-policy`で収録、学習、ポリシー実行ができます。
@@ -125,9 +125,9 @@ Python APIもUIやテレオペと同じ安全処理を通るので、関節の�
 
 ```bash
 ghand download-hand-model                                    # MediaPipeの手検出モデルを取得（初回のみ）
-ghand teleop --camera 0 --port auto --rerun                  # Webカメラの手の動き → LEAP V1 KAIZEN
+ghand teleop --camera 0 --port auto --rerun                  # Webカメラの手の動き → LEAP V1 Kaizen
 ghand record --repo-id <user>/ghand-demo --port auto         # テレオペをLeRobotデータセットに収録
-ghand train --repo-id <user>/ghand-demo                      # LEAP V1 KAIZEN向けの設定で学習
+ghand train --repo-id <user>/ghand-demo                      # LEAP V1 Kaizen向けの設定で学習
 ghand run-policy --policy-path outputs/train/<run> --backend mujoco   # 学習したポリシーをMuJoCoで実行
 ```
 
@@ -135,7 +135,7 @@ ghand run-policy --policy-path outputs/train/<run> --backend mujoco   # 学習�
 
 ## LEAP Handから移る方へ
 
-LEAP V1 KAIZENはLEAP Hand v1と互換になるように作られています。サーボ、モータID、サーボの原点が同じなので、LEAP Hand APIとそれ向けに書かれたコードはそのままLEAP V1 KAIZENを動かせます。ghandのPython APIは関節を名前で扱い、手を開いた姿勢を0とするラジアンで表します。LEAPのベクトルとの相互変換には`ghand.hand.leap`の関数を使ってください。詳細は[移行ノート](./docs/en/guides/coming-from-leap-hand.md)を参照してください。
+LEAP V1 KaizenはLEAP Hand v1と互換になるように作られています。サーボ、モータID、サーボの原点が同じなので、LEAP Hand APIとそれ向けに書かれたコードはそのままLEAP V1 Kaizenを動かせます。ghandのPython APIは関節を名前で扱い、手を開いた姿勢を0とするラジアンで表します。LEAPのベクトルとの相互変換には`ghand.hand.leap`の関数を使ってください。詳細は[移行ノート](./docs/en/guides/coming-from-leap-hand.md)を参照してください。
 
 ## ドキュメント
 

@@ -1,4 +1,4 @@
-"""LeRobot Robot runtime adapter for LEAP V1 KAIZEN."""
+"""LeRobot Robot runtime adapter for LEAP V1 Kaizen."""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ from ghand.teleop.webcam import Webcam
 
 
 class GHandRobot(Robot):
-    """LeRobot-compatible LEAP V1 KAIZEN robot facade backed by ``HandOperatorRuntime``."""
+    """LeRobot-compatible LEAP V1 Kaizen robot facade backed by ``HandOperatorRuntime``."""
 
     config_class = GHandRobotConfig
     name = "ghand"
@@ -263,10 +263,10 @@ class GHandRobot(Robot):
         extras = tuple(sorted(action_keys - expected_keys))
         if missing:
             missing_text = ", ".join(missing)
-            raise ValueError(f"Missing LEAP V1 KAIZEN action key(s): {missing_text}.")
+            raise ValueError(f"Missing LEAP V1 Kaizen action key(s): {missing_text}.")
         if extras:
             extras_text = ", ".join(extras)
-            raise ValueError(f"Unsupported LEAP V1 KAIZEN action key(s): {extras_text}.")
+            raise ValueError(f"Unsupported LEAP V1 Kaizen action key(s): {extras_text}.")
 
     def _position_targets(self, action: RobotAction) -> dict[str, float]:
         targets: dict[str, float] = {}
@@ -363,7 +363,7 @@ class GHandRobot(Robot):
         render_camera = getattr(runtime.controller.bus, "render_camera", None)
         if not callable(render_camera):
             raise RuntimeError(
-                f"LEAP V1 KAIZEN backend {self.config.backend!r} does not provide camera {camera_name!r}."
+                f"LEAP V1 Kaizen backend {self.config.backend!r} does not provide camera {camera_name!r}."
             )
         return render_camera(
             camera_name,

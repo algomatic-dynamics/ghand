@@ -1,4 +1,4 @@
-"""Versioned convex collision assets used by the LEAP V1 KAIZEN MuJoCo exporter."""
+"""Versioned convex collision assets used by the LEAP V1 Kaizen MuJoCo exporter."""
 
 from __future__ import annotations
 

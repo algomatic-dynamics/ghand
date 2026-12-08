@@ -1,4 +1,4 @@
-"""Joint vocabulary of the LEAP V1 KAIZEN hand: sides, joint order, and channel names."""
+"""Joint vocabulary of the LEAP V1 Kaizen hand: sides, joint order, and channel names."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ JOINT_CURRENT_LIMIT_KEY: Final[str] = "current_limit_ma"
 JOINT_CURRENT_RESIDUAL_KEY: Final[str] = "current_residual_ma"
 JOINT_CONTACT_KEY: Final[str] = "contact"
 
-# A 16-DoF, four-finger joint-space layout matching the packaged LEAP V1 KAIZEN URDF.
+# A 16-DoF, four-finger joint-space layout matching the packaged LEAP V1 Kaizen URDF.
 # The order intentionally follows the URDF/Dynamixel ID hierarchy:
 # ring=id0..3, middle=id4..7, index=id8..11, thumb=id12..15.
 # Values are joint positions in radians.
@@ -99,7 +99,7 @@ def make_hand_joint_component(
     *,
     position_key: str = JOINT_POSITION_KEY,
 ) -> JointComponent:
-    """Return the LEAP V1 KAIZEN hand component for a side."""
+    """Return the LEAP V1 Kaizen hand component for a side."""
 
     normalized_side = validate_hand_side(side)
     return JointComponent(
@@ -128,13 +128,13 @@ def compose_joint_position_names(components: Sequence[JointComponent]) -> tuple[
 
 
 def make_hand_joint_names(side: HandSide | str) -> tuple[str, ...]:
-    """Return LeRobot channel names for one LEAP V1 KAIZEN hand component."""
+    """Return LeRobot channel names for one LEAP V1 Kaizen hand component."""
 
     return make_hand_joint_component(side).position_names()
 
 
 def make_hand_joint_current_names(side: HandSide | str) -> tuple[str, ...]:
-    """Return present-current observation channel names for one LEAP V1 KAIZEN hand."""
+    """Return present-current observation channel names for one LEAP V1 Kaizen hand."""
 
     return make_hand_joint_component(
         side,
@@ -143,7 +143,7 @@ def make_hand_joint_current_names(side: HandSide | str) -> tuple[str, ...]:
 
 
 def make_hand_joint_current_limit_names(side: HandSide | str) -> tuple[str, ...]:
-    """Return current-limit action channel names for one LEAP V1 KAIZEN hand."""
+    """Return current-limit action channel names for one LEAP V1 Kaizen hand."""
 
     return make_hand_joint_component(
         side,

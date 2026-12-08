@@ -1,4 +1,4 @@
-"""LeRobot plugin entry point for the LEAP V1 KAIZEN hand.
+"""LeRobot plugin entry point for the LEAP V1 Kaizen hand.
 
 Importing this module registers the ``ghand`` robot type with LeRobot. The
 implementation lives in :mod:`ghand.lerobot_plugin`.

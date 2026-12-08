@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use ghand in your research, please cite it as below."
-title: "ghand: Python SDK, teleoperation, and simulation tooling for the LEAP V1 KAIZEN robot hand"
+title: "ghand: Python SDK, teleoperation, and simulation tooling for the LEAP V1 Kaizen robot hand"
 type: software
 authors:
   - name: "Algomatic Dynamics"

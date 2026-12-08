@@ -1,7 +1,7 @@
 # ghand documentation
 
 ghand is a Python toolkit for operating, teleoperating, simulating, and collecting
-learning data for LEAP V1 KAIZEN, a four-finger, 16-DoF robot hand.
+learning data for LEAP V1 Kaizen, a four-finger, 16-DoF robot hand.
 
 !!! warning "Start without hardware"
 

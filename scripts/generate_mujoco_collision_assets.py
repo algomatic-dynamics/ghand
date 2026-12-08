@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the packaged LEAP V1 KAIZEN MuJoCo convex collision assets in place."""
+"""Regenerate the packaged LEAP V1 Kaizen MuJoCo convex collision assets in place."""
 
 from pathlib import Path
 

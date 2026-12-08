@@ -1,4 +1,4 @@
-"""LeRobot RobotConfig registration for LEAP V1 KAIZEN."""
+"""LeRobot RobotConfig registration for LEAP V1 Kaizen."""
 
 from __future__ import annotations
 
@@ -74,11 +74,11 @@ class GHandRobotConfig(RobotConfig):
         if self.backend == "real" and not self.port:
             raise ValueError("port is required when backend='real'.")
         if self.backend in {"real", "mujoco"} and self.side != "right":
-            raise ValueError("Real and MuJoCo LEAP V1 KAIZEN robots currently support side='right' only.")
+            raise ValueError("Real and MuJoCo LEAP V1 Kaizen robots currently support side='right' only.")
         if self.backend == "mujoco" and (
             self.control_mode != "position" or self.dataset_schema != "position"
         ):
-            raise ValueError("MuJoCo LEAP V1 KAIZEN robot currently supports position-only control only.")
+            raise ValueError("MuJoCo LEAP V1 Kaizen robot currently supports position-only control only.")
         if self.dataset_schema == "position-current" and self.control_mode != "current-position":
             raise ValueError("dataset_schema='position-current' requires control_mode='current-position'.")
         if self.include_current_diagnostics and self.dataset_schema != "position-current":

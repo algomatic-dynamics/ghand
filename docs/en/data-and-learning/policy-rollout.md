@@ -1,7 +1,7 @@
 # Policy rollout
 
 `ghand run-policy` wraps `lerobot-record` to evaluate a trained policy against a
-MuJoCo, real, or fake LEAP V1 KAIZEN backend while saving the rollout as a
+MuJoCo, real, or fake LEAP V1 Kaizen backend while saving the rollout as a
 LeRobot dataset.
 
 ## MuJoCo rollout

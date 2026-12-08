@@ -1,4 +1,4 @@
-"""Python SDK for the LEAP V1 KAIZEN robot hand."""
+"""Python SDK for the LEAP V1 Kaizen robot hand."""
 
 from __future__ import annotations
 

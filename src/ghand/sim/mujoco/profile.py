@@ -1,4 +1,4 @@
-"""Versioned MuJoCo physics and control contract for LEAP V1 KAIZEN."""
+"""Versioned MuJoCo physics and control contract for LEAP V1 Kaizen."""
 
 from __future__ import annotations
 
@@ -397,7 +397,7 @@ def make_mujoco_joint_calibrations(
     )
     if missing:
         missing_text = ", ".join(missing)
-        raise ValueError(f"URDF is missing LEAP V1 KAIZEN joint limits for: {missing_text}.")
+        raise ValueError(f"URDF is missing LEAP V1 Kaizen joint limits for: {missing_text}.")
     return tuple(
         _MujocoJointCalibration(
             joint_name=calibration.joint_name,

@@ -1,7 +1,7 @@
 # lerobot_robot_ghand
 
 Installing this distribution lets the LeRobot command-line tools discover the
-LEAP V1 KAIZEN hand automatically, because LeRobot imports every installed
+LEAP V1 Kaizen hand automatically, because LeRobot imports every installed
 package whose name starts with `lerobot_robot_`:
 
 ```bash

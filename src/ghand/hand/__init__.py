@@ -1,4 +1,4 @@
-"""The LEAP V1 KAIZEN hand: joint vocabulary, calibration, targets, model assets, and LEAP conversion."""
+"""The LEAP V1 Kaizen hand: joint vocabulary, calibration, targets, model assets, and LEAP conversion."""
 
 from ghand.hand.calibration import (
     DEFAULT_JOINT_DIRECTIONS,

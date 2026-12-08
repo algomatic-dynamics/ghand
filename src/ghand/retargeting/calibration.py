@@ -189,7 +189,7 @@ class ThumbAbductionCalibration:
 
 @dataclass(frozen=True)
 class ThumbJointTargets:
-    """Normalized LEAP V1 KAIZEN thumb joint targets for one canonical hand pose."""
+    """Normalized LEAP V1 Kaizen thumb joint targets for one canonical hand pose."""
 
     thumb_cmc_side: float
     thumb_cmc_flex: float
@@ -391,7 +391,7 @@ class PoseFeatureAnchor:
 
 @dataclass(frozen=True)
 class RobotPoseTargets:
-    """Normalized LEAP V1 KAIZEN joint targets for one canonical retargeting pose."""
+    """Normalized LEAP V1 Kaizen joint targets for one canonical retargeting pose."""
 
     joints: Mapping[str, float]
 
@@ -415,7 +415,7 @@ class RobotPoseTargets:
 
 
 def default_thumb_targets() -> dict[str, ThumbJointTargets]:
-    """Return mechanically-informed default targets for the LEAP V1 KAIZEN thumb."""
+    """Return mechanically-informed default targets for the LEAP V1 Kaizen thumb."""
 
     return _thumb_targets_from_robot_pose_targets(default_robot_pose_targets())
 
@@ -433,7 +433,7 @@ def default_thumb_pose_anchors() -> dict[str, ThumbPoseAnchor]:
 
 
 def default_robot_pose_targets() -> dict[str, RobotPoseTargets]:
-    """Return default LEAP V1 KAIZEN target anchors for the calibration poses."""
+    """Return default LEAP V1 Kaizen target anchors for the calibration poses."""
 
     return {
         "flat_closed": _robot_pose(

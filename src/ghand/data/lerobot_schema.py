@@ -276,7 +276,7 @@ def make_hand_lerobot_features(
     image_dtype: str = DEFAULT_IMAGE_DTYPE,
     include_aux: bool = True,
 ) -> FeatureDict:
-    """Return a fresh LeRobot feature dictionary for LEAP V1 KAIZEN hand datasets."""
+    """Return a fresh LeRobot feature dictionary for LEAP V1 Kaizen hand datasets."""
 
     components = [make_hand_joint_component(side) for side in sides]
     return make_joint_lerobot_features(
@@ -370,7 +370,7 @@ def make_lerobot_features(
     image_dtype: str = DEFAULT_IMAGE_DTYPE,
     include_aux: bool = True,
 ) -> FeatureDict:
-    """Return a fresh default LeRobot feature dictionary for LEAP V1 KAIZEN hand datasets."""
+    """Return a fresh default LeRobot feature dictionary for LEAP V1 Kaizen hand datasets."""
 
     return make_hand_lerobot_features(
         sides=sides,

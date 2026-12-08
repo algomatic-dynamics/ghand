@@ -38,7 +38,7 @@ HOME_POSE: Final[str] = "home"
 
 
 class Hand:
-    """One LEAP V1 KAIZEN hand on a fake, real, or MuJoCo backend.
+    """One LEAP V1 Kaizen hand on a fake, real, or MuJoCo backend.
 
     Joint positions are radians keyed by short joint names such as
     ``index_mcp_flex``; the full LeRobot channel names are accepted too.

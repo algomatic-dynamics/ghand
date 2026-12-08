@@ -114,7 +114,7 @@ from ghand.viewer import RerunViewer
 
 app = typer.Typer(
     name="ghand",
-    help="LEAP V1 KAIZEN hand SDK: control, teleoperation, simulation, and learning tooling.",
+    help="LEAP V1 Kaizen hand SDK: control, teleoperation, simulation, and learning tooling.",
     no_args_is_help=True,
 )
 motor_app = typer.Typer(help="Dynamixel motor checks on the bus.", no_args_is_help=True)
@@ -199,7 +199,7 @@ class DatasetSchemaOption(str, Enum):
 
 
 class LeRobotPluginBackendOption(str, Enum):
-    """CLI choices for the LEAP V1 KAIZEN LeRobot robot plugin backend."""
+    """CLI choices for the LEAP V1 Kaizen LeRobot robot plugin backend."""
 
     fake = "fake"
     mujoco = "mujoco"
@@ -1134,7 +1134,7 @@ def create_lerobot_dataset(
         help="Local dataset root. Defaults to LeRobot's cache location.",
     ),
     task: str = typer.Option(
-        "Record LEAP V1 KAIZEN hand teleoperation",
+        "Record LEAP V1 Kaizen hand teleoperation",
         "--task",
         help="Task string stored on every LeRobot frame.",
     ),
@@ -1794,7 +1794,7 @@ def lerobot_policy_smoke(
         LeRobotPluginBackendOption.fake,
         "--backend",
         case_sensitive=False,
-        help="LEAP V1 KAIZEN LeRobot backend used for the one-step smoke.",
+        help="LEAP V1 Kaizen LeRobot backend used for the one-step smoke.",
     ),
     port: str | None = typer.Option(
         None,
@@ -1835,7 +1835,7 @@ def lerobot_policy_smoke(
         OperatorControlModeOption.position,
         "--control-mode",
         case_sensitive=False,
-        help="Runtime control mode used by the LEAP V1 KAIZEN robot plugin.",
+        help="Runtime control mode used by the LEAP V1 Kaizen robot plugin.",
     ),
     default_current_limit_ma: float | None = typer.Option(
         None,
@@ -1866,7 +1866,7 @@ def lerobot_policy_smoke(
         help="Print machine-readable JSON instead of a compact table.",
     ),
 ) -> None:
-    """Run one LeRobot policy/action step through the LEAP V1 KAIZEN robot plugin."""
+    """Run one LeRobot policy/action step through the LEAP V1 Kaizen robot plugin."""
 
     port = _resolve_port_option(port)
 
@@ -2002,7 +2002,7 @@ def train(
         help="Print the resolved lerobot-train command without running it.",
     ),
 ) -> None:
-    """Run lerobot-train with recommended LEAP V1 KAIZEN defaults.
+    """Run lerobot-train with recommended LEAP V1 Kaizen defaults.
 
     Unknown options are forwarded to lerobot-train verbatim and override the
     generated defaults, e.g. `--policy.optimizer_lr=5e-5`.
@@ -2069,7 +2069,7 @@ def run_policy(
         LeRobotPluginBackendOption.mujoco,
         "--backend",
         case_sensitive=False,
-        help="LEAP V1 KAIZEN robot backend for the rollout: mujoco, real, or fake.",
+        help="LEAP V1 Kaizen robot backend for the rollout: mujoco, real, or fake.",
     ),
     port: str | None = typer.Option(
         None,
@@ -2111,7 +2111,7 @@ def run_policy(
         help="Rollout dataset root. Defaults to `data/<dataset-name>`.",
     ),
     task: str = typer.Option(
-        "Evaluate LEAP V1 KAIZEN policy",
+        "Evaluate LEAP V1 Kaizen policy",
         "--task",
         help="Task string stored on every rollout frame.",
     ),
@@ -2435,10 +2435,10 @@ def motor_scan(
     all_ids: bool = typer.Option(
         False,
         "--all-ids",
-        help="Scan Dynamixel IDs 0..15 instead of the LEAP V1 KAIZEN real-hand motor map.",
+        help="Scan Dynamixel IDs 0..15 instead of the LEAP V1 Kaizen real-hand motor map.",
     ),
 ) -> None:
-    """Read encoder state for the expected LEAP V1 KAIZEN Dynamixel IDs without moving motors."""
+    """Read encoder state for the expected LEAP V1 Kaizen Dynamixel IDs without moving motors."""
 
     port = _resolve_port_option(port)
 
@@ -2474,7 +2474,7 @@ def export_mujoco_model(
     urdf: Path | None = typer.Option(
         None,
         "--urdf",
-        help="Source URDF. Defaults to the packaged right-hand LEAP V1 KAIZEN model.",
+        help="Source URDF. Defaults to the packaged right-hand LEAP V1 Kaizen model.",
     ),
     validate: bool = typer.Option(
         False,

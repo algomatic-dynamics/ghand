@@ -1,4 +1,4 @@
-"""Joint-to-motor calibration of the LEAP V1 KAIZEN hand and the fixed packaged mapping."""
+"""Joint-to-motor calibration of the LEAP V1 Kaizen hand and the fixed packaged mapping."""
 
 from __future__ import annotations
 
@@ -368,7 +368,7 @@ def validate_real_hand_joint_calibrations(
             or not math.isclose(actual.upper_rad, required.upper_rad, abs_tol=1e-12)
         ):
             raise ValueError(
-                "Real-hand mapping does not match the current packaged LEAP V1 KAIZEN model "
+                "Real-hand mapping does not match the current packaged LEAP V1 Kaizen model "
                 f"at entry {actual.joint_name!r}."
             )
     return tuple(parsed)

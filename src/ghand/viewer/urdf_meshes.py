@@ -26,7 +26,7 @@ def prepare_rerun_urdf(
     """Return a Rerun-compatible URDF path, converting local PLY meshes to GLB.
 
     Rerun 0.32 can log URDF files, but its viewer does not render PLY assets.
-    The packaged LEAP V1 KAIZEN URDF references PLY meshes, so this prepares a
+    The packaged LEAP V1 Kaizen URDF references PLY meshes, so this prepares a
     cached URDF that references converted GLB meshes while leaving the source
     assets intact.
     """

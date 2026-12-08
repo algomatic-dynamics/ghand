@@ -1,4 +1,4 @@
-"""One-step policy smoke helpers for LEAP V1 KAIZEN LeRobot integration."""
+"""One-step policy smoke helpers for LEAP V1 Kaizen LeRobot integration."""
 
 from __future__ import annotations
 
