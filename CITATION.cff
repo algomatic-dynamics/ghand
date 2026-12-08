@@ -6,5 +6,5 @@ authors:
   - name: "Algomatic Dynamics"
 repository-code: "https://github.com/algomatic-dynamics/ghand"
 license: Apache-2.0
-version: 0.1.0
-date-released: "2026-10-03"
+version: 0.1.1
+date-released: "2026-12-08"

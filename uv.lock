@@ -809,7 +809,7 @@ http = [
 
 [[package]]
 name = "ghand"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "dynamixel-sdk" },
@@ -1321,7 +1321,7 @@ wheels = [
 
 [[package]]
 name = "lerobot-robot-ghand"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "packages/lerobot-robot-ghand" }
 dependencies = [
     { name = "ghand", extra = ["lerobot"] },

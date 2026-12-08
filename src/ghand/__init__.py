@@ -6,7 +6,7 @@ from typing import TYPE_CHECKING
 
 __all__ = ["Hand", "__version__"]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 if TYPE_CHECKING:
     from ghand.control.hand_api import Hand

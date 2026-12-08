@@ -1,6 +1,6 @@
 [project]
 name = "ghand"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python SDK, webcam teleoperation, and simulation tooling for the LEAP V1 Kaizen robot hand."
 readme = "README.md"
 authors = [

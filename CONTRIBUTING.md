@@ -14,6 +14,21 @@ uv sync --extra dev --extra teleop --extra viewer --extra ui --extra sim
 The `lerobot` extra is optional and large; add it when you work on dataset
 recording or policy rollout.
 
+## Preparing a release
+
+Add the release notes under `Unreleased` in `CHANGELOG.md`, then run the
+following command with the target version.
+
+```bash
+uv run scripts/bump_version.py 0.1.1
+```
+
+The script updates both package versions, the lockfile, the CLI version, and
+the citation metadata. It moves the unreleased notes under a heading dated
+today. Review and commit the changes. Once the release commit passes CI on
+`main`, push its matching tag (for example, `v0.1.1`) to publish both
+packages to PyPI.
+
 ## Checks
 
 Run these before opening a pull request. Continuous integration runs the same

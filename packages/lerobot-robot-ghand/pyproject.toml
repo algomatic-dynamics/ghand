@@ -1,6 +1,6 @@
 [project]
 name = "lerobot_robot_ghand"
-version = "0.1.0"
+version = "0.1.1"
 description = "LeRobot robot plugin for the LEAP V1 Kaizen hand; installs auto-discovery of --robot.type=ghand."
 readme = "README.md"
 requires-python = ">=3.11,<3.13"

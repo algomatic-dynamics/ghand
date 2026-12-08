@@ -5,6 +5,14 @@ All notable changes to ghand are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-08
+
+### Fixed
+
+- Corrected the product name to LEAP V1 Kaizen.
+
+## [0.1.0] - 2026-10-03
+
 ### Added
 
 - First public release: Dynamixel hand control with the `Hand` facade and
